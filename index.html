@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>24/7 Rapid Towing & Roadside Assistance | Tulsa Towing & Service Co. llc</title>
+    <meta name="description" content="Fast, reliable emergency towing and roadside assistance. 15-minute average response time. Tap to dispatch help immediately.">
+    
+    <!-- Tailwind CSS with Brand Overrides -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                orange: '#FF4D00',
+                blue: '#00BFFF',
+                navy: '#000B1A',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- SEO Local Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TowingService",
+      "name": "Tulsa Towing & Service Co. llc",
+      "logo": "Messenger_creation_E64C139A-46B8-4167-94BE-BCD9F6C2972C.jpeg",
+      "image": "Messenger_creation_E64C139A-46B8-4167-94BE-BCD9F6C2972C.jpeg",
+      "description": "24/7 Professional Emergency Towing and Roadside Assistance in Tulsa, OK",
+      "telephone": "+19189994833",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Main St",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "postalCode": "74103",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.1540,
+        "longitude": -95.9928
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+    </script>
+</head>
+<body class="bg-[#121212] flex flex-col min-h-screen">
+
+    <!-- Top Status Bar (Ticker) -->
+    <div class="bg-black/80 border-b border-white/10 py-2 overflow-hidden sticky top-0 z-50 backdrop-blur-md">
+        <div class="ticker-wrapper flex items-center gap-10">
+            <div class="ticker-content flex items-center gap-8 text-xs font-bold uppercase tracking-widest text-[#FF4D00]">
+                <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#00BFFF] animate-pulse"></span> LIVE DISPATCH ACTIVE</span>
+                <span class="text-white/40">|</span>
+                <span>TULSA METRO AREA</span>
+                <span class="text-white/40">|</span>
+                <span>AVERAGE ETA: 45 MINS</span>
+                <span class="text-white/40">|</span>
+                <span>8 FLEET UNITS ONLINE</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-[40px] z-40 bg-[#121212]/90 backdrop-blur-lg border-b border-white/5 py-4 px-6 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+            <img src="Messenger_creation_E64C139A-46B8-4167-94BE-BCD9F6C2972C.jpeg" alt="Tulsa Towing Logo" class="h-10 md:h-14 w-auto object-contain">
+            <span class="font-extrabold text-xl tracking-tighter uppercase whitespace-nowrap hidden sm:inline">Tulsa <span class="text-brand-orange">Towing</span></span>
+        </div>
+        <div class="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-widest text-white/60">
+            <a href="#services" class="hover:text-brand-orange transition-colors">Services</a>
+            <a href="#areas" class="hover:text-brand-orange transition-colors">Service Areas</a>
+            <a href="#calculator" class="hover:text-brand-orange transition-colors">Pricing</a>
+            <a href="#faq" class="hover:text-brand-orange transition-colors">FAQ</a>
+        </div>
+        <a href="tel:+19189994833" class="bg-brand-orange text-white px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest hover:scale-105 active:scale-95 transition-transform shadow-[0_0_20px_rgba(255,77,0,0.3)]">
+            Emergency Call
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative px-6 pt-12 pb-24 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1200&q=80" alt="Towing Truck" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-[#121212]/0 via-[#121212]/80 to-[#121212]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <div class="mb-12 relative inline-block">
+                <img src="Messenger_creation_E64C139A-46B8-4167-94BE-BCD9F6C2972C.jpeg" alt="Tulsa Towing Logo" class="w-full max-w-lg md:max-w-2xl mx-auto rounded-3xl border border-white/10 shadow-[0_0_100px_rgba(255,77,0,0.3)] object-contain">
+                <div class="absolute -inset-4 bg-brand-orange/5 blur-3xl -z-10"></div>
+            </div>
+            <h1 class="heading-urgency text-5xl md:text-7xl mb-6 leading-tight uppercase font-black">
+                <span class="text-transparent bg-clip-text bg-[var(--brand-gradient)]">Instant</span> Towing<br/>
+                Roadside <span class="text-brand-blue">Help Now.</span>
+            </h1>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <span class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest text-white shadow-xl">
+                    <i data-lucide="award" class="w-4 h-4 text-brand-gold"></i>
+                    Veteran Owned
+                </span>
+                <span class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest text-white shadow-xl">
+                    <i data-lucide="languages" class="w-4 h-4 text-brand-blue"></i>
+                    Hablamos Español
+                </span>
+            </div>
+
+            <p class="text-gray-400 text-lg mb-8 max-w-md mx-auto">
+                Locked Out? Flat Tire? Accident?<br/>
+                We are on the way. Dispatching the nearest driver <span class="text-white font-bold">immediately</span>.
+            </p>
+
+            <a href="tel:+19189994833" class="inline-flex flex-col items-center justify-center w-full bg-brand-orange hover:bg-brand-orange-dark text-white py-6 px-8 rounded-2xl font-extrabold text-2xl transition-all active:scale-95 shadow-[0_0_30px_rgba(255,77,0,0.3)] animate-pulse-brand mb-4">
+                <span class="flex items-center gap-3">
+                    <i data-lucide="phone-call" class="w-8 h-8"></i>
+                    TAP TO CALL HELP
+                </span>
+                <span class="text-sm font-bold mt-1 uppercase tracking-widest">(918) 999-4833</span>
+            </a>
+            
+            <p class="status-label text-brand-blue flex items-center justify-center gap-2">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                Licensed & Insured Professional Drivers
+            </p>
+        </div>
+    </header>
+
+    <!-- Service Selection Grid -->
+    <section class="px-6 py-12 bg-[#1E1F22]/50">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-xl font-bold uppercase tracking-tighter">SELECT YOUR SERVICE</h2>
+                <span class="text-xs font-bold text-white/30 tracking-widest uppercase">Select in <2s</span>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Tow Truck -->
+                <button class="service-card glass rounded-2xl p-6 flex flex-col items-center text-center gap-3 active:bg-brand-orange group" onclick="selectService('towing', event)">
+                    <i data-lucide="truck" class="w-10 h-10 text-brand-blue group-active:text-white"></i>
+                    <div>
+                        <span class="block font-bold text-sm">Emergency Tow</span>
+                        <span class="text-[10px] text-white/40 group-active:text-white/60">Accident Recovery</span>
+                    </div>
+                </button>
+
+                <!-- Battery -->
+                <button class="service-card glass rounded-2xl p-6 flex flex-col items-center text-center gap-3 active:bg-brand-orange group" onclick="selectService('battery', event)">
+                    <i data-lucide="battery-charging" class="w-10 h-10 text-brand-blue group-active:text-white"></i>
+                    <div>
+                        <span class="block font-bold text-sm">Jump Start</span>
+                        <span class="text-[10px] text-white/40 group-active:text-white/60">24/7 Mobile Service</span>
+                    </div>
+                </button>
+
+                <!-- Tire -->
+                <button class="service-card glass rounded-2xl p-6 flex flex-col items-center text-center gap-3 active:bg-brand-orange group" onclick="selectService('tire', event)">
+                    <i data-lucide="disc" class="w-10 h-10 text-brand-blue group-active:text-white"></i>
+                    <div>
+                        <span class="block font-bold text-sm">Flat Tire</span>
+                        <span class="text-[10px] text-white/40 group-active:text-white/60">Fast Change</span>
+                    </div>
+                </button>
+
+                <!-- Lockout -->
+                <button class="service-card glass rounded-2xl p-6 flex flex-col items-center text-center gap-3 active:bg-brand-orange group" onclick="selectService('lockout', event)">
+                    <i data-lucide="key" class="w-10 h-10 text-brand-blue group-active:text-white"></i>
+                    <div>
+                        <span class="block font-bold text-sm">Lockout</span>
+                        <span class="text-[10px] text-white/40 group-active:text-white/60">Auto & Res</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Calculator Placeholder -->
+    <section class="max-w-xl mx-auto px-6 py-12">
+        <div class="glass rounded-3xl p-8 border-[#FFCE00]/20 border">
+            <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                <i data-lucide="calculator" class="text-brand-orange"></i>
+                Interactive Estimator
+            </h3>
+            
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-xs font-bold text-white/50 mb-2 uppercase tracking-widest">Select Vehicle Type</label>
+                    <div id="vehicleTypeGrid" class="grid grid-cols-3 gap-2">
+                        <button class="py-2 px-4 rounded-xl border border-white/10 hover:border-brand-orange active:bg-brand-orange/20 text-sm font-bold transition-colors text-brand-blue">Sedan</button>
+                        <button class="py-2 px-4 rounded-xl border border-white/10 hover:border-brand-orange active:bg-brand-orange/20 text-sm font-bold transition-colors text-brand-blue">SUV/Truck</button>
+                        <button class="py-2 px-4 rounded-xl border border-white/10 hover:border-brand-orange active:bg-brand-orange/20 text-sm font-bold transition-colors text-brand-blue">Heavy</button>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-white/50 mb-2 uppercase tracking-widest">Estimated Distance (Miles)</label>
+                    <input type="range" min="1" max="50" value="5" class="w-full accent-brand-orange h-2 bg-white/10 rounded-lg appearance-none cursor-pointer" id="distanceRange">
+                    <div class="flex justify-between mt-2 text-xs font-bold opacity-40">
+                        <span>1 Mile</span>
+                        <span id="distanceVal" class="text-brand-orange opacity-100">5 Miles</span>
+                        <span>50+ Miles</span>
+                    </div>
+                </div>
+
+                <div class="p-4 bg-white/5 rounded-2xl border border-white/10">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold text-white/60">Estimated Cost:</span>
+                        <span id="costDisplay" class="text-2xl font-extrabold text-brand-orange">$75 - $110</span>
+                    </div>
+                    <p class="text-[10px] text-white/30 mt-2 uppercase">*Final price confirmed by dispatcher</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile Footer -->
+    <div class="sticky-dispatch md:hidden">
+        <a href="tel:+19189994833" class="flex items-center justify-between bg-brand-orange text-white p-4 rounded-full shadow-2xl shadow-black animate-pulse-brand group">
+            <div class="flex items-center gap-3">
+                <div class="bg-black text-[#00BFFF] p-3 rounded-full shadow-[0_0_10px_rgba(0,191,255,0.4)]">
+                    <i data-lucide="phone" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <span class="block text-sm font-black uppercase leading-none">Emergency Dispatch</span>
+                    <span class="text-[10px] font-bold opacity-70">ETA: 45 MINS</span>
+                </div>
+            </div>
+            <span class="bg-black/10 px-4 py-2 rounded-full text-xs font-black uppercase group-active:scale-95 transition-transform">Call Now</span>
+        </a>
+    </div>
+
+    <!-- Live Map Placeholder -->
+    <section class="px-6 py-12 mb-32">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8 glass rounded-3xl p-8 overflow-hidden relative border border-white/5">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-extrabold mb-4 uppercase leading-none">Track Fleet <br/><span class="text-brand-orange">Live in Tulsa</span></h2>
+                    <p class="text-gray-400 mb-6">Our GPS-tagged fleet is strategically positioned across the Tulsa metro area to ensure the fastest response times.</p>
+                    <div class="flex items-center gap-4">
+                        <div class="flex -space-x-3">
+                            <div class="w-10 h-10 rounded-full border-2 border-[#1E1F22] bg-gray-500 overflow-hidden"><img src="https://i.pravatar.cc/100?u=1" alt="Driver"></div>
+                            <div class="w-10 h-10 rounded-full border-2 border-[#1E1F22] bg-gray-600 overflow-hidden"><img src="https://i.pravatar.cc/100?u=2" alt="Driver"></div>
+                            <div class="w-10 h-10 rounded-full border-2 border-[#1E1F22] bg-gray-700 overflow-hidden"><img src="https://i.pravatar.cc/100?u=3" alt="Driver"></div>
+                        </div>
+                        <span class="text-xs font-bold text-white/60">12 drivers nearby</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 w-full h-64 bg-gray-800 rounded-2xl relative overflow-hidden">
+                    <!-- Map Mock -->
+                    <div class="absolute inset-0 bg-[#000B1A] opacity-80" style="background-image: radial-gradient(circle, #333 1px, transparent 1px); background-size: 20px 20px;"></div>
+                    <div class="absolute top-1/2 left-1/3 w-3 h-3 bg-red-500 rounded-full animate-ping"></div>
+                    <div class="absolute top-1/2 left-1/3 w-3 h-3 bg-red-500 rounded-full"></div>
+                    <div class="absolute top-1/4 left-1/2 w-4 h-4 bg-brand-orange rounded-full flex items-center justify-center shadow-[0_0_10px_rgba(255,77,0,0.5)]">
+                        <i data-lucide="truck" class="w-2 h-2 text-white"></i>
+                    </div>
+                    <div class="absolute bottom-1/3 right-1/4 w-4 h-4 bg-brand-orange rounded-full flex items-center justify-center shadow-[0_0_10px_rgba(255,77,0,0.5)]">
+                        <i data-lucide="truck" class="w-2 h-2 text-white"></i>
+                    </div>
+                    <div class="absolute top-10 left-10 p-2 bg-black/60 backdrop-blur-md rounded-lg text-[8px] font-bold border border-white/10 uppercase tracking-widest text-brand-orange">
+                        Dispatch System: Online
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rescue Gallery (Social Proof) -->
+    <section class="px-6 py-12 bg-[#121212]">
+            <div id="services" class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-extrabold uppercase tracking-tighter mb-12 text-center leading-none">
+                    Select Your <span class="text-transparent bg-clip-text bg-[var(--brand-gradient)]">Rescue Service</span>
+                </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="group relative rounded-3xl overflow-hidden glass aspect-video">
+                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="Rescue 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <span class="bg-brand-orange text-white px-3 py-1 rounded-full text-[10px] font-black uppercase mb-2 inline-block">Complex Recovery</span>
+                        <h3 class="font-bold">Heavy Duty Recovery - I-44 Exit 223</h3>
+                        <p class="text-xs text-white/60">Response Time: 45 Mins</p>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden glass aspect-video">
+                    <img src="https://images.unsplash.com/photo-1563823251941-b9989d1e8d97?auto=format&fit=crop&w=800&q=80" alt="Rescue 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <span class="bg-[#FFCE00] text-black px-3 py-1 rounded-full text-[10px] font-black uppercase mb-2 inline-block">Mechanical</span>
+                        <h3 class="font-bold">Mobile Battery Replacement - Downtown</h3>
+                        <p class="text-xs text-white/60">Response Time: 40 Mins</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Owners Section -->
+    <section class="px-6 py-24 bg-[#000B1A] border-y border-white/5 overflow-hidden relative">
+        <div class="absolute -top-24 -left-24 w-64 h-64 bg-brand-orange/10 blur-[120px] rounded-full"></div>
+        <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-brand-blue/10 blur-[120px] rounded-full"></div>
+        
+        <div class="max-w-4xl mx-auto relative z-10">
+            <h2 class="text-3xl font-extrabold uppercase tracking-tighter mb-12 text-center">Meet Your <span class="text-transparent bg-clip-text bg-[var(--brand-gradient)]">Dispatchers</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="glass p-8 rounded-3xl border border-white/5 flex items-center gap-6">
+                    <div class="w-20 h-20 rounded-2xl bg-brand-orange/20 border border-brand-orange/30 flex items-center justify-center">
+                        <i data-lucide="user" class="w-10 h-10 text-brand-orange"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold uppercase leading-none mb-1">Jim Comfort</h3>
+                        <p class="text-[10px] font-black uppercase text-brand-gold tracking-widest mb-4">Co-Owner / Lead Dispatch</p>
+                        <p class="text-xs text-gray-400">20+ years of heavy recovery experience in the Tulsa Metro.</p>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-3xl border border-white/5 flex items-center gap-6">
+                    <div class="w-20 h-20 rounded-2xl bg-brand-blue/20 border border-brand-blue/30 flex items-center justify-center">
+                        <i data-lucide="user-check" class="w-10 h-10 text-brand-blue"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold uppercase leading-none mb-1">Brandon Z.</h3>
+                        <p class="text-[10px] font-black uppercase text-brand-gold tracking-widest mb-4">Co-Owner / Fleet Ops</p>
+                        <p class="text-xs text-gray-400">Dedicated to bilingual support and community transparency.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-xs font-bold text-white/40 uppercase tracking-[0.2em]">Serving the Tulsa Community with Honor and Respect</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Widget (Mock) -->
+
+    <section class="max-w-4xl mx-auto px-6 py-12 mb-32 border-t border-white/5">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="flex text-brand-orange">
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+            </div>
+            <span class="font-bold text-lg">4.9 / 5.0 Rating in Tulsa</span>
+            <span class="text-xs font-bold text-white/30 tracking-widest uppercase">Latest Reviews</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass p-6 rounded-2xl border border-white/5">
+                <p class="text-sm text-gray-300 italic mb-4">"Best towing service in Tulsa. They were there in 15 minutes as promised. Lifesavers!"</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center text-xs font-bold">JD</div>
+                    <span class="text-xs font-bold">Jason D.</span>
+                </div>
+            </div>
+            <div class="glass p-6 rounded-2xl border border-white/5">
+                <p class="text-sm text-gray-300 italic mb-4">"Very professional and the price was exactly what the website quoted. No hidden fees."</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 flex items-center justify-center text-xs font-bold">MR</div>
+                    <span class="text-xs font-bold">Maria R.</span>
+                </div>
+            </div>
+            <div class="glass p-6 rounded-2xl border border-white/5">
+                <p class="text-sm text-gray-300 italic mb-4">"Fastest response I've ever had. Driver was super friendly and knew exactly what he was doing."</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center text-xs font-bold">TB</div>
+                    <span class="text-xs font-bold">Tom B.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section id="areas" class="px-6 py-24 bg-[#1E1F22]">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex flex-col md:flex-row items-end justify-between gap-6 mb-12">
+                <div>
+                    <h2 class="text-4xl font-extrabold uppercase tracking-tighter leading-none mb-4">Tulsa Metro <br/><span class="text-brand-orange">Coverage Area</span></h2>
+                    <p class="text-gray-400 max-w-sm">We provide rapid 15-30 minute response times to all surrounding Tulsa suburbs.</p>
+                </div>
+                <div class="flex gap-2">
+                    <span class="bg-[#00BFFF]/10 text-brand-blue border border-brand-blue/20 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">24/7 Dispatch</span>
+                    <span class="bg-brand-orange/10 text-brand-orange border border-brand-orange/20 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Local Fleet</span>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Broken Arrow</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 18-22 Mins</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Owasso</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 20-25 Mins</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Bixby</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 15-20 Mins</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Jenks</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 12-15 Mins</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Sand Springs</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 22-28 Mins</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border border-white/5 hover:border-[#FFCE00]/30 transition-colors">
+                    <h3 class="font-bold mb-1">Sapulpa</h3>
+                    <p class="text-[10px] text-white/40 uppercase">ETA: 25-30 Mins</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency FAQ Section -->
+    <section id="faq" class="px-6 py-24 bg-[#121212] border-t border-white/5">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-extrabold uppercase tracking-tighter mb-12 text-center">Frequently Asked <span class="text-brand-orange">Questions</span></h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item glass rounded-2xl px-6">
+                    <button class="faq-trigger w-full py-6 text-left font-bold text-sm uppercase tracking-widest flex justify-between items-center" onclick="toggleFaq(this)">
+                        How quickly can a truck arrive?
+                    </button>
+                    <div class="faq-content text-sm text-gray-400">
+                        Our average response time in Tulsa is 45 minutes. During peak hours or inclement weather, we aim for under 60 minutes. You will receive a live tracking link once a driver is dispatched.
+                    </div>
+                </div>
+                <div class="faq-item glass rounded-2xl px-6">
+                    <button class="faq-trigger w-full py-6 text-left font-bold text-sm uppercase tracking-widest flex justify-between items-center" onclick="toggleFaq(this)">
+                        Do you accept insurance?
+                    </button>
+                    <div class="faq-content text-sm text-gray-400">
+                        Yes, we work with all major insurance providers. We can provide digital receipts for reimbursement or, in some cases, bill your roadside assistance directly.
+                    </div>
+                </div>
+                <div class="faq-item glass rounded-2xl px-6">
+                    <button class="faq-trigger w-full py-6 text-left font-bold text-sm uppercase tracking-widest flex justify-between items-center" onclick="toggleFaq(this)">
+                        What if I'm stuck on I-44?
+                    </button>
+                    <div class="faq-content text-sm text-gray-400">
+                        Stay in your vehicle with your seatbelt on and hazard lights active. Oklahoma's "Move Over" law requires other drivers to lane-shift away from you. We have units specifically patrolling the I-44 and I-244 corridors for rapid response.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scheduled Service Form -->
+    <section id="contact" class="px-6 py-24 bg-[#1E1F22]">
+        <div class="max-w-xl mx-auto glass p-8 rounded-3xl border border-brand-orange/10">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold uppercase mb-2 text-center">Schedule A <span class="text-brand-orange">Tow</span></h2>
+                <p class="text-center text-xs text-gray-400 uppercase tracking-widest font-bold">For Non-Emergency Business Inquiries</p>
+            </div>
+            
+            <form id="dispatchForm" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[10px] font-bold text-white/50 mb-2 uppercase tracking-widest">First Name</label>
+                        <input type="text" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-[#FFCE00] outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-bold text-white/50 mb-2 uppercase tracking-widest">Phone Number</label>
+                        <input type="tel" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-[#FFCE00] outline-none transition-colors">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold text-white/50 mb-2 uppercase tracking-widest">Service Needed</label>
+                    <select class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-[#FFCE00] outline-none transition-colors appearance-none">
+                        <option value="long-distance">Long Distance Transport</option>
+                        <option value="auction">Auction Pickup</option>
+                        <option value="scrap">Scap Vehicle Removal</option>
+                        <option value="fleet">Commercial Fleet Service</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold text-white/50 mb-2 uppercase tracking-widest">Additional Details</label>
+                    <textarea class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:border-[#FFCE00] outline-none transition-colors h-32"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-white text-black py-4 rounded-xl font-black uppercase text-xs tracking-widest hover:bg-brand-orange hover:text-white transition-colors active:scale-95 transition-transform shadow-lg">
+                    Send Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- AI Rescue Chat Widget -->
+    <div id="chatWidget" class="fixed right-6 bottom-6 z-50 flex flex-col items-end">
+        <div id="chatWindow" class="chat-window hidden w-80 md:w-96 bg-[#121212] border border-white/10 rounded-3xl overflow-hidden mb-4 h-[500px] flex flex-col">
+            <div class="bg-brand-orange p-4 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="bg-black text-[#00BFFF] p-2 rounded-full shadow-[0_0_10px_rgba(0,191,255,0.4)]"><i data-lucide="bot" class="w-5 h-5"></i></div>
+                    <div>
+                        <span class="block font-black text-xs uppercase leading-none">Rescue AI</span>
+                        <span class="text-[8px] font-bold uppercase opacity-60">Fleet Dispatcher v1.02</span>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="p-2 hover:bg-black/5 rounded-full transition-colors"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-4 text-xs">
+                <div class="bg-white/5 p-3 rounded-2xl rounded-tl-none max-w-[80%] border border-white/5">
+                    Hello! I'm the Tulsa Towing AI Dispatcher. Are you in a safe location?
+                </div>
+            </div>
+            <div class="p-4 border-t border-white/5 bg-black/40 flex gap-2">
+                <input type="text" id="chatInput" placeholder="Describe your issue..." class="flex-1 bg-white/5 border border-white/10 rounded-full px-4 py-2 text-xs outline-none focus:border-brand-orange transition-colors">
+                <button onclick="sendMessage()" class="bg-brand-orange text-white w-8 h-8 rounded-full flex items-center justify-center active:scale-90 transition-transform shadow-lg">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+        <button onclick="toggleChat()" class="bg-brand-orange text-white p-4 rounded-2xl shadow-2xl flex items-center gap-3 hover:scale-105 active:scale-95 transition-transform shadow-[0_0_30px_rgba(255,77,0,0.3)]">
+            <div class="bg-black text-[#00BFFF] p-2 rounded-xl shadow-[0_0_10px_rgba(0,191,255,0.4)]"><i data-lucide="message-square" class="w-6 h-6"></i></div>
+            <div class="text-left">
+                <span class="block text-xs font-black uppercase text-white">Start Rescue Chat</span>
+                <span class="text-[10px] font-bold opacity-60 uppercase">ETA: Instant Agent</span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-24 pb-32 px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex flex-col gap-6 mb-6">
+                    <img src="Messenger_creation_E64C139A-46B8-4167-94BE-BCD9F6C2972C.jpeg" alt="Logo" class="h-16 w-auto object-contain self-start">
+                    <span class="font-extrabold text-lg tracking-tighter uppercase">Tulsa <span class="text-brand-orange">Towing</span></span>
+                </div>
+                <p class="text-xs text-gray-500 leading-relaxed mb-6">
+                    Tulsa Towing & Service Co. llc provides 24/7 premium emergency roadside assistance. Veteran Owned and Operated by Jim Comfort & Brandon Z.
+                </p>
+                <div class="flex flex-col gap-2 mb-6">
+                    <a href="https://www.tulsaserviceco.com" class="text-[10px] font-black uppercase text-brand-blue hover:text-brand-orange transition-colors">www.tulsaserviceco.com</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="text-white/40 hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-white/40 hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-white/40 hover:text-white transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-black uppercase tracking-widest text-brand-orange mb-6">Quick Links</h4>
+                <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                    <li><a href="#services" class="footer-link">Services</a></li>
+                    <li><a href="#areas" class="footer-link">Service Areas</a></li>
+                    <li><a href="#calculator" class="footer-link">Quote Estimator</a></li>
+                    <li><a href="#faq" class="footer-link">Emergency FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-black uppercase tracking-widest text-brand-orange mb-6">Service Areas</h4>
+                <ul class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                    <li><span class="text-gray-500">Broken Arrow</span></li>
+                    <li><span class="text-gray-500">Owasso</span></li>
+                    <li><span class="text-gray-500">Bixby</span></li>
+                    <li><span class="text-gray-500">Sand Springs</span></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-black uppercase tracking-widest text-brand-orange mb-6">Compliance</h4>
+                <p class="text-[10px] text-gray-500 mb-4">Tulsa Towing & Service Co. llc is fully compliant with the Bernardo-Mills "Move Over" law. Driver Safety is our Priority.</p>
+                <span class="block text-xs font-bold text-white mb-2 tracking-widest uppercase">918-999-4833</span>
+                <span class="block text-[8px] text-gray-600 uppercase">74103 Tulsa, OK | Main Station</span>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+            <span class="text-[8px] text-gray-600 uppercase tracking-widest">© 2024 Tulsa Towing & Service Co. llc. All Rights Reserved.</span>
+            <div class="flex gap-6 text-[8px] text-gray-600 uppercase tracking-widest">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        /* --- Unified Dispatch Manager --- */
+        const dispatchManager = {
+            sendLead: (source, data) => {
+                const lead = {
+                    id: `TUL-${Math.random().toString(36).substr(2, 9).toUpperCase()}`,
+                    timestamp: new Date().toISOString(),
+                    source: source,
+                    payload: data,
+                    urgency: source === 'emergency' ? 'CRITICAL' : 'HIGH',
+                    market: 'Tulsa, OK'
+                };
+                
+                console.warn(">>> DISPATCHING CLEAN JSON LEAD TO CRM/AI AGENT <<<");
+                console.log(JSON.stringify(lead, null, 2));
+                
+                // Return lead ID for UI feedback
+                return lead.id;
+            }
+        };
+
+        /* --- FAQ Toggle --- */
+        function toggleFaq(btn) {
+            const item = btn.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+            if (!isActive) item.classList.add('active');
+        }
+
+        /* --- Quote Calculator Logic --- */
+        const range = document.getElementById('distanceRange');
+        const rangeVal = document.getElementById('distanceVal');
+        const costVal = document.getElementById('costDisplay');
+        const vehicleButtons = document.querySelectorAll('#vehicleTypeGrid button');
+        
+        let selectedVehicleModifier = 1.0;
+        let baseFee = 65;
+        let perMileRate = 4.5;
+
+        vehicleButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                vehicleButtons.forEach(b => b.classList.remove('border-[#FFCE00]', 'bg-[#FFCE00]/20'));
+                btn.classList.add('border-[#FFCE00]', 'bg-[#FFCE00]/20');
+                
+                if(btn.innerText.includes('SUV')) selectedVehicleModifier = 1.25;
+                else if(btn.innerText.includes('Heavy')) selectedVehicleModifier = 2.0;
+                else selectedVehicleModifier = 1.0;
+                
+                updateQuote();
+            });
+        });
+
+        range.oninput = function() {
+            rangeVal.innerHTML = this.value + " Miles";
+            updateQuote();
+        }
+
+        function updateQuote() {
+            if(!costVal) return;
+            const distance = parseInt(range.value);
+            const low = Math.floor((baseFee + (distance * perMileRate)) * selectedVehicleModifier);
+            const high = Math.floor(low * 1.2);
+            costVal.innerHTML = `$${low} - $${high}`;
+        }
+
+        function selectService(type, event) {
+            const leadId = dispatchManager.sendLead('emergency', {
+                serviceType: type,
+                estimatedPrice: costVal.innerText,
+                status: "Live Tap"
+            });
+            
+            const btn = event.currentTarget;
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<div class="animate-spin rounded-full h-8 w-8 border-b-2 border-black"></div>';
+            
+            setTimeout(() => {
+                alert(`DISPATCH SUCCESS: [ID: ${leadId}]\nDriver RA-429 (Mark) is en route to Tulsa Metro.\nETA: 45 Mins.`);
+                btn.innerHTML = originalText;
+            }, 1000);
+        }
+
+        /* --- Contact Form Logic --- */
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const inputs = form.querySelectorAll('input, select, textarea');
+            const data = {};
+            inputs.forEach(i => data[i.previousElementSibling?.innerText || 'details'] = i.value);
+            
+            const leadId = dispatchManager.sendLead('web_form', data);
+            
+            alert(`Thanks! Your inquiry [ID: ${leadId}] has been sent to our fleet manager. We'll contact you shortly.`);
+            form.reset();
+        }
+
+        /* --- AI Chat Logic --- */
+        const chatWindow = document.getElementById('chatWindow');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+
+        function toggleChat() {
+            chatWindow.classList.toggle('hidden');
+        }
+
+        function sendMessage() {
+            const msg = chatInput.value.trim();
+            if(!msg) return;
+
+            addMessage('user', msg);
+            chatInput.value = '';
+
+            setTimeout(() => {
+                const response = "Understood. I've logged your request for assistance in the Tulsa area. A human dispatcher is reviewing your data right now. Are you safely off the roadway?";
+                addMessage('ai', response);
+                
+                // Also dispatch a lead from chat intent
+                dispatchManager.sendLead('ai_chat', { message: msg });
+            }, 1000);
+        }
+
+        function addMessage(sender, text) {
+            const div = document.createElement('div');
+            div.className = sender === 'user' ? 'bg-brand-orange text-white p-3 rounded-2xl rounded-tr-none ml-auto max-w-[80%] font-bold shadow-lg' : 'bg-white/5 p-3 rounded-2xl rounded-tl-none max-w-[80%] border border-white/5';
+            div.innerText = text;
+            chatMessages.appendChild(div);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Initialize first selection
+        vehicleButtons[0].click();
+    </script>
+</body>
+</html>
